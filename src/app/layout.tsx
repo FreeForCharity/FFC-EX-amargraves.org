@@ -32,7 +32,37 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body suppressHydrationWarning={true}>{children}</body>
+      <body suppressHydrationWarning={true}>
+        {children}
+        <footer
+          style={{
+            background: '#0b1220',
+            color: '#d5dbe6',
+            fontSize: '14px',
+            lineHeight: 1.6,
+            padding: '14px 12px',
+            textAlign: 'center',
+          }}
+        >
+          Supported by{' '}
+          <a
+            href="https://freeforcharity.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: 'inherit', textDecoration: 'underline' }}
+          >
+            Free For Charity
+          </a>
+          {' | '}
+          <a
+            href="https://github.com/FreeForCharity/FFC-EX-amargraves.org#manage-this-site"
+            rel="noopener"
+            style={{ color: 'inherit', textDecoration: 'underline' }}
+          >
+            Manage this site
+          </a>
+        </footer>
+      </body>
     </html>
   )
 }
